@@ -221,6 +221,12 @@ logger:
     custom_components.nl_grid_watch: debug
 ```
 
+## Security & Privacy
+
+- **Automated security scanning:** Continuously scanned on every commit, pull request, and weekly schedule with [GitHub CodeQL](https://github.com/DonTranQuiL/NL-Grid-Watch-For-Home-assistant/actions/workflows/codeql.yml) and **Dependabot** vulnerability alerts.
+- **No telemetry or tracking:** This integration does not collect analytics or phone home — it only communicates with its configured data source and your local Home Assistant instance.
+- **Responsible disclosure:** Private vulnerability reporting is enabled. See [SECURITY.md](https://github.com/DonTranQuiL/NL-Grid-Watch-For-Home-assistant/security/policy) to report a security issue privately.
+
 ## Credits
 
 - Capacity data © Netbeheer Nederland and the Dutch grid operators
